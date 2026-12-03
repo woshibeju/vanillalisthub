@@ -39,18 +39,37 @@ void sum_pair() {
     (void)total;
 }
 
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
+void average_values() {
+    int values[3] = {12, 18, 24};
+    int total = values[0] + values[1] + values[2];
+    int average = total / 3;
+    (void)average;
+}
+
 extern "C" int gentle_spruce();
-extern "C" void calm_cove();
-extern "C" void placid_ripple();
-extern "C" void silver_haven();
+extern "C" void lucid_signal();
+extern "C" void lunar_summit();
+extern "C" void misty_quartz();
+extern "C" void lunar_crescent();
 
 int main() {
     sort_small();
     count_vowels();
     geometric_sum();
     sum_pair();
-    calm_cove();
-    placid_ripple();
-    silver_haven();
+    count_multiples();
+    average_values();
+    lucid_signal();
+    lunar_summit();
+    misty_quartz();
+    lunar_crescent();
     return gentle_spruce();
 }
